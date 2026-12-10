@@ -558,6 +558,10 @@ nav a:focus-visible,
     width: 100%;
 }
 
+.better-auth-credentials {
+    width: 100%;
+}
+
 .project-credentials p {
     margin: 0 0 8px;
     line-height: 1.5;
