@@ -507,6 +507,62 @@ nav a:focus-visible,
     outline-offset: 5px;
 }
 
+.project-actions {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+.project-actions .project-button {
+    flex: 1;
+    margin-top: 0;
+    text-align: center;
+}
+
+.project-button1 {
+    display: inline-block;
+    background-color: #292568;
+    color: #FFFFFF;
+    width: 170px;
+    min-height: 36px;
+    padding: 6px 2px;
+
+    font-size: 15px;
+    flex: 0 0 auto;
+    border: 2px solid #292568;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(41, 37, 104, 0.20);
+    text-align: center;
+}
+
+.project-button1:hover {
+    background-color: #5145A6;
+}
+
+.project-actions .project-button-small {
+    flex: 0 0 auto;
+    padding: 8px 16px;
+}
+
+.project-credentials {
+    flex: 1;
+    background-color: #EDE9FE;
+    border-radius: 8px;
+    padding: 12px 16px;
+     margin-top: 12px;
+}
+
+.project-credentials p {
+    margin: 0 0 8px;
+    line-height: 1.5;
+}
+
+.project-credentials p:last-child {
+    margin-bottom: 0;
+}
+
 .project-repositories {
     display: flex;
     flex-wrap: wrap;
