@@ -1008,3 +1008,18 @@ nav a:focus-visible,
         height: 230px;
     }
 }
+
+/* ===== BETTER AUTH PROJECT IMAGE ===== */
+
+.project-card img[src$="better-auth.png"] {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (max-width: 600px) {
+    .project-card img[src$="better-auth.png"] {
+        height: 230px;
+    }
+}
